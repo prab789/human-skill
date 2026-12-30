@@ -10,20 +10,23 @@ A Codex-compatible plugin that packages the Humanizer skill.
 
 ## Install in Codex
 
-From Codex CLI, add this repository as a plugin marketplace:
+Add this GitHub repository as a plugin marketplace:
 
 ```bash
-codex plugin marketplace add https://github.com/prab789/human-skill
-codex plugin install humanizer@human-skill
+codex plugin marketplace add prab789/human-skill
 ```
 
-Then open the plugin browser with `/plugins`, confirm that Humanizer is enabled, and start a new Codex session.
+Then launch Codex, open the plugin browser with `/plugins`, select the `human-skill` marketplace, find **Humanizer**, and choose **Install plugin**. Start a new Codex session before using it.
 
-If your Codex client uses the repository marketplace automatically, open this repository as a trusted project and enable `humanizer@human-skill` in the plugin settings.
+To check configured marketplaces:
+
+```bash
+codex plugin marketplace list
+```
 
 ## Use
 
-Ask Codex to:
+Ask Codex:
 
 ```text
 Use $humanizer to rewrite this text in my voice without changing its facts.
