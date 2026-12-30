@@ -1,0 +1,20 @@
+{
+  "name": "human-skill",
+  "interface": {
+    "displayName": "Prabhav's Skills"
+  },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
