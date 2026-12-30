@@ -1,0 +1,27 @@
+{
+  "name": "humanizer",
+  "version": "5.0.2",
+  "description": "Rewrite AI-sounding English prose so it reads like the writer without changing what it says.",
+  "author": {
+    "name": "Prabhav Pandey",
+    "url": "https://github.com/prab789"
+  },
+  "homepage": "https://github.com/prab789/human-skill",
+  "repository": "https://github.com/prab789/human-skill",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "humanizer", "prose", "style"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Humanizer",
+    "shortDescription": "Make AI-written text sound like the writer",
+    "longDescription": "Rewrites AI-sounding English prose while preserving meaning, facts, quotations, names, dates, numbers and the writer's voice.",
+    "category": "Productivity",
+    "developerName": "Prabhav Pandey",
+    "websiteUrl": "https://github.com/prab789/human-skill",
+    "defaultPrompt": [
+      "Use $humanizer to rewrite this text in my voice without changing its facts.",
+      "Humanize this draft while preserving its meaning and details.",
+      "Review this text for AI-writing patterns without rewriting it."
+    ]
+  }
+}
